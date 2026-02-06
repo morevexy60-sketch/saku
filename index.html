@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saku - Next-Gen External</title>
+    <meta name="description" content="Saku is a high-performance external built for speed, precision, and reliability.">
+    <link rel="icon" href="images/saku-icon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="splash" id="splash">
+        <div class="splash-content">
+            <img src="images/saku-icon.png" alt="Saku" class="splash-logo">
+            <div class="splash-bar"><div class="splash-bar-fill"></div></div>
+        </div>
+    </div>
+
+    <canvas id="particles"></canvas>
+
+    <nav class="navbar" id="navbar">
+        <a href="#" class="nav-brand">
+            <img src="images/saku-icon.png" alt="Saku" class="nav-logo">
+        </a>
+        <div class="nav-links">
+            <a href="#faq">FAQ</a>
+            <a href="https://discord.gg/getsaku" target="_blank">Discord</a>
+        </div>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-glow"></div>
+        <div class="hero-content">
+            <img src="images/saku-wordmark.png" alt="Saku" class="hero-wordmark">
+
+            <div class="hero-card glow-border">
+                <div class="hero-card-inner">
+                    <a href="#faq" class="hc-btn">
+                        <svg width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                        FAQ
+                    </a>
+                    <div class="hc-sep"></div>
+                    <a href="https://discord.gg/getsaku" class="hc-btn" target="_blank">
+                        <svg width="16" height="16" viewbox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"></path></svg>
+                        Discord
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-badges">
+                <div class="notice-badge">
+                    <span class="notice-dot"></span>
+                    <span>License Required</span>
+                </div>
+                <div class="domain-badge glow-border">
+                    <div class="domain-badge-inner">
+                        <svg width="14" height="14" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        <span>SAKU.WTF</span>
+                    </div>
+                </div>
+            </div>
+
+            <p class="hero-legal">By downloading, you agree to our <a href="/tos.html">Terms of Service</a> and <a href="/privacy.html">Privacy Policy</a>.</p>
+
+            <div class="hero-stats">
+                <div class="stat-card glow-border">
+                    <div class="stat-card-inner">
+                        <span class="stat-val">99.9%</span>
+                        <span class="stat-label">Uptime</span>
+                    </div>
+                </div>
+                <div class="stat-card glow-border">
+                    <div class="stat-card-inner">
+                        <span class="stat-val">$20</span>
+                        <span class="stat-label">Lifetime</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-heading">Built Different</h2>
+            <p class="section-sub">Everything you need, nothing you don't.</p>
+            <div class="features-grid">
+                <div class="card">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                    </div>
+                    <h3>Blazing Fast</h3>
+                    <p>Optimized engine with near-zero latency. Instant response, every time.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    </div>
+                    <h3>Undetected</h3>
+                    <p>Advanced protection layers keeping you safe. Continuously updated to stay ahead.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                    </div>
+                    <h3>Clean UI</h3>
+                    <p>Minimal, modern interface designed for efficiency. No clutter, just what you need.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">
+                        <svg width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                    </div>
+                    <h3>Community</h3>
+                    <p>Active Discord community. Get support and updates instantly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section-heading">FAQ</h2>
+            <p class="section-sub">Common questions, quick answers.</p>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-q" aria-expanded="false">
+                        <span>What is Saku?</span>
+                        <svg class="faq-arrow" width="18" height="18" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-a"><p>Saku is a next-generation external engineered for speed, stability, and security. Built for users who demand top-tier performance.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" aria-expanded="false">
+                        <span>Do I need a license?</span>
+                        <svg class="faq-arrow" width="18" height="18" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-a"><p>Yes, Saku requires a valid license key to operate. You can purchase one through our dashboard or Discord server.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" aria-expanded="false">
+                        <span>What platforms are supported?</span>
+                        <svg class="faq-arrow" width="18" height="18" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-a"><p>Saku currently supports Windows 10 and Windows 11. Additional platform support may come in the future.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" aria-expanded="false">
+                        <span>Is Saku safe to download?</span>
+                        <svg class="faq-arrow" width="18" height="18" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-a"><p>Only download Saku from our official website or Discord. Third-party sources may distribute modified or malicious versions. Always verify you're on the correct domain.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" aria-expanded="false">
+                        <span>How do I get help?</span>
+                        <svg class="faq-arrow" width="18" height="18" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                    </button>
+                    <div class="faq-a"><p>Join our Discord community for real-time support, or open a ticket through the dashboard. Our team is active daily.</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-left">
+                <img src="images/saku-icon.png" alt="Saku" class="footer-logo">
+                <span class="footer-brand-name">Saku</span>
+            </div>
+            <div class="footer-center">
+                <a href="#">Home</a>
+                <a href="#faq">FAQ</a>
+                <a href="/tos.html">Terms</a>
+                <a href="/privacy.html">Privacy</a>
+                <a href="https://discord.gg/getsaku" target="_blank">Discord</a>
+            </div>
+            <p class="footer-copy">&copy; 2026 Saku. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
